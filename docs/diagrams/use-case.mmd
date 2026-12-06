@@ -1,0 +1,25 @@
+flowchart LR
+  Visitor([Visitor])
+  Owner([Site Owner])
+
+  subgraph Portfolio[Personal Portfolio Website]
+    UC1((View intro))
+    UC2((Switch language KK/RU/EN))
+    UC3((View education & plans))
+    UC4((View subjects))
+    UC5((View projects))
+    UC6((View hobbies/activities))
+    UC7((Open public contact links))
+    UC8((Read privacy note))
+    UC9((Update content & deploy))
+  end
+
+  Visitor --> UC1
+  Visitor --> UC2
+  Visitor --> UC3
+  Visitor --> UC4
+  Visitor --> UC5
+  Visitor --> UC6
+  Visitor --> UC7
+  Visitor --> UC8
+  Owner --> UC9

@@ -1,0 +1,38 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language on every main page,high,1
+US-01,US,FR-01,As a visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian",high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all text is Kazakh",high,1
+US-03,US,FR-01,As a visitor I want to read the site in English,high,1
+AC-03,AC,US-03,"Given the home page, When I select EN, Then all text is English",high,1
+FR-02,FR,,Visitor can open all required portfolio sections,high,1
+US-04,US,FR-02,As a visitor I want to learn about the owner's education and plans,high,1
+AC-04,AC,US-04,"Given the site, When I open Education, Then I see KBTU, major, school, and future plans",high,1
+US-05,US,FR-02,As a visitor I want to see projects and subjects,high,1
+AC-05,AC,US-05,"Given the site, When I open Projects and Subjects, Then I see project cards with links and completed subjects",high,1
+US-06,US,FR-02,"As a visitor I want to find hobbies, activities, and contact links",medium,1
+AC-06,AC,US-06,"Given the site, When I open Hobbies or Contact section, Then I see activities and public professional links",medium,1
+FR-03,FR,,The site preserves language choice and works without private data collection,high,1
+US-07,US,FR-03,As a returning visitor I want my language choice remembered,medium,2
+AC-07,AC,US-07,"Given I selected a language, When I open another page, Then the same language is applied",medium,2
+US-08,US,FR-03,As a privacy-conscious visitor I want no private data collection,high,1
+AC-08,AC,US-08,"Given the site, When I review pages and storage, Then there is no form tracking and only language preference is stored",high,1
+FR-04,FR,,The site is responsive and accessible on desktop and mobile,high,1
+AC-09,AC,FR-04,"Given a 375px wide screen, When pages load, Then there is no horizontal scrolling",high,1
+FR-05,FR,,The site includes a privacy statement,high,1
+AC-10,AC,FR-05,"Given the footer, When I open Privacy note, Then I see what is published and what is not published",high,1
+FR-06,FR,,The site provides public contact/professional links,medium,1
+AC-11,AC,FR-06,"Given the contact section, When I click Telegram/GitHub/LinkedIn/LeetCode/Codeforces, Then public profile links open over HTTPS",medium,1
+FR-07,FR,,The site exposes required automated-check markers,high,2
+AC-12,AC,FR-07,"Given any main page, When automated checks inspect markup, Then lang buttons, html lang, data-section, charset, viewport, title, and image alt markers exist",high,2
+FR-08,FR,,The site is deployable as static files to InfinityFree htdocs,high,2
+AC-13,AC,FR-08,"Given the src folder contents, When uploaded to InfinityFree htdocs, Then the site loads over HTTPS without broken assets",high,2
+NFR-01,NFR,,Responsive layout from 360px to 1920px without horizontal scrolling,high,1
+NFR-02,NFR,,"Semantic and accessible HTML (landmarks, labels, alt text, keyboard focus, skip link)",high,1
+NFR-03,NFR,,"No secrets, private personal data, tracking, or backend dependencies",high,1
+NFR-04,NFR,,Static site loads fast with no build step and no heavy external fonts/libraries,medium,1
+NFR-05,NFR,,All public URLs/assets use HTTPS and no broken links/missing files,high,2
+NFR-06,NFR,,"Maintainable structure: separate HTML, css/, js/, i18n/ JSON files",medium,1
+NFR-07,NFR,,Translations are consistent for required languages (KK/RU/EN) across pages,high,2
+NFR-08,NFR,,UTF-8 encoding for multilingual content including Cyrillic/Kazakh text,high,1

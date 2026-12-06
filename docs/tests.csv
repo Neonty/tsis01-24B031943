@@ -1,0 +1,14 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,Open home page and click RU (data-testid=lang-ru),All visible text becomes Russian and html lang=ru,Russian text displayed; html lang=ru,PASS,2026-12-06,docs/evidence/t01-ru.png,
+T-02,AC-02,language,Open home page and click KK (data-testid=lang-kk),All visible text becomes Kazakh and html lang=kk,Kazakh text displayed; html lang=kk,PASS,2026-12-06,docs/evidence/t02-kk.png,
+T-03,AC-03,language,Open home page and click EN (data-testid=lang-en),All visible text becomes English and html lang=en,English text displayed; html lang=en,PASS,2026-12-06,docs/evidence/t03-en.png,
+T-04,AC-04,content,Open Education page in EN,"Shows KBTU, Information Systems, school, and future plans",Required education and plans content visible,PASS,2026-12-06,docs/evidence/t04-education.png,
+T-05,AC-05,content,Open Subjects and Projects pages,Shows completed subjects and 3 project cards with repository links,Subjects and projects visible with GitHub links,PASS,2026-12-06,docs/evidence/t05-projects.png,
+T-06,AC-06,content,Open Hobbies page and home contact section,Shows hobbies/activities and public contact links,Activities and public links visible,PASS,2026-12-06,docs/evidence/t06-contact.png,
+T-07,AC-07,language,"Select RU on home, navigate to Projects page, reload",RU remains selected after navigation/reload,RU persisted via localStorage,PASS,2026-12-06,docs/evidence/t07-persist.png,
+T-08,AC-08,privacy,Inspect page/network/storage; review privacy note,No forms/tracking; only localStorage key portfolio-language; privacy note present,Only language preference stored; no tracking/forms,PASS,2026-12-06,docs/evidence/t08-privacy.png,
+T-09,AC-09,responsive,Open each main page at 375px width in DevTools,No horizontal scrolling; content readable,No horizontal overflow at 375px (also checked 360px),PASS,2026-12-06,docs/evidence/t09-mobile.png,
+T-10,AC-10,content,Click Privacy note in footer,Privacy page explains published/not published data and language storage,Privacy statement visible,PASS,2026-12-06,docs/evidence/t10-privacy-page.png,
+T-11,AC-11,links,Click Telegram/GitHub/LinkedIn/LeetCode/Codeforces links,Each opens correct public HTTPS profile,All public links use HTTPS and open correct profiles,PASS,2026-12-06,docs/evidence/t11-links.png,
+T-12,AC-12,markup,Inspect HTML for required test markers and metadata,"lang-kk/ru/en testids, html lang changes, data-section markers, charset, viewport, title, img alt present",All required markers present on main pages,PASS,2026-12-06,docs/evidence/t12-markup.png,
+T-13,AC-13,deployment,Upload src/ contents to InfinityFree htdocs and open public HTTPS URL,Site loads over HTTPS with no broken/missing/insecure assets,Not deployed yet (local preview only),FAIL,2026-12-06,docs/evidence/deploy-home.png,Deploy to InfinityFree and re-test on public HTTPS URL

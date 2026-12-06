@@ -1,0 +1,22 @@
+{
+  "student_id": "TODO-STUDENT-ID",
+  "full_name": "Nurgazin Nurassyl",
+  "group": "TODO-GROUP",
+  "site_url": "https://TODO-INFINITYFREE-URL/",
+  "repo_url": "https://github.com/TODO-USERNAME/tsis01-TODO-STUDENT-ID",
+  "release_tag": "v1.0",
+  "vibe_platform": "N/A (coded manually with AI assistance in OpenCode)",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Turkish (tr) and Korean (ko) are bonus languages; KK/RU/EN are the required languages.",
+    "Public project repositories are linked, but no live demo/screenshot case studies are published yet.",
+    "Subject and project descriptions should be reviewed by the owner for final accuracy before submission.",
+    "Deployment URL and final commit SHA must be filled in before form submission."
+  ]
+}

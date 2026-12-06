@@ -1,0 +1,17 @@
+flowchart TB
+  subgraph Browser[Browser]
+    HTML[HTML Pages\nindex/education/subjects/projects/activities/privacy]
+    CSS[css/style.css]
+    JS[js/main.js + js/config.js]
+    I18N[i18n/*.json]
+    Assets[assets/images + favicon]
+    LS[(localStorage\nportfolio-language)]
+  end
+
+  User([Visitor]) --> HTML
+  HTML --> CSS
+  HTML --> JS
+  JS --> I18N
+  JS --> LS
+  HTML --> Assets
+  JS -->|updates text + html lang| HTML
