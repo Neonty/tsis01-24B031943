@@ -144,7 +144,10 @@
     "languageRussianText": "Advanced professional communication.",
     "languageEnglish": "English",
     "languageEnglishText": "Upper-intermediate professional communication.",
-    "plansTodo": "After graduation I plan to serve one year in the army and then start working as a .NET developer (no master's degree planned). After 1–2 years of work and LeetCode practice, I want to apply to a FAANG company such as Google."
+    "plansTodo": "After graduation I plan to serve one year in the army and then start working as a .NET developer (no master's degree planned). After 1–2 years of work and LeetCode practice, I want to apply to a FAANG company such as Google.",
+    "epamTitle": "EPAM Systems",
+    "epamText": "Training / course (details can be updated).",
+    "epamMeta": "Training"
   },
   "subjects": {
     "eyebrow": "Subjects",
@@ -259,19 +262,25 @@
   "moments": {
     "eyebrow": "Moments",
     "title": "Moments",
-    "lead": "A few photos and memories I want to keep here.",
+    "lead": "A few photos and memories.",
     "feedEyebrow": "Photos",
-    "feedTitle": "Little snapshots",
+    "feedTitle": "Moments",
     "carouselLabel": "Photo carousel",
     "prev": "Previous photo",
     "next": "Next photo",
     "dots": "Slide position",
     "post1Meta": "Graduation · 2024",
-    "post1Caption": "I'm happy to announce that I graduated from high school and made it to KBTU! 🎓✨",
+    "post1Caption": "Graduated from high school and got into KBTU. 🎓",
     "post1Alt1": "Nurassyl at his high school graduation ceremony",
     "post1Alt2": "Nurassyl with his school principal at graduation",
     "post1Alt3": "Nurassyl receiving flowers at graduation",
     "post1Alt4": "Nurassyl holding flowers after graduation",
-    "post1Alt5": "Nurassyl celebrating graduation with classmates"
+    "post1Alt5": "Nurassyl celebrating graduation with classmates",
+    "post2Meta": "EPAM Systems",
+    "post2Caption": "EPAM training. 💻",
+    "post2Alt1": "EPAM training photo 1",
+    "post2Alt2": "EPAM training photo 2",
+    "post2Alt3": "EPAM training photo 3",
+    "post2Alt4": "EPAM training photo 4"
   }
 }

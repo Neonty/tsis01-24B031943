@@ -144,7 +144,10 @@
     "languageRussianText": "고급 수준의 전문적 의사소통.",
     "languageEnglish": "영어",
     "languageEnglishText": "중상급 수준의 전문적 의사소통.",
-    "plansTodo": "졸업 후 1년간 군 복무를 마치고 .NET 개발자로 일할 계획입니다(석사 계획 없음). 1–2년의 실무 경험과 LeetCode 연습 후 Google 같은 FAANG 기업에 지원하고 싶습니다."
+    "plansTodo": "졸업 후 1년간 군 복무를 마치고 .NET 개발자로 일할 계획입니다(석사 계획 없음). 1–2년의 실무 경험과 LeetCode 연습 후 Google 같은 FAANG 기업에 지원하고 싶습니다.",
+    "epamTitle": "EPAM Systems",
+    "epamText": "교육 / 과정 (세부 정보는 업데이트 가능).",
+    "epamMeta": "교육"
   },
   "subjects": {
     "eyebrow": "과목",
@@ -259,19 +262,25 @@
   "moments": {
     "eyebrow": "순간들",
     "title": "순간들",
-    "lead": "여기에 남겨두고 싶은 사진과 기억들입니다.",
+    "lead": "사진과 기억 몇 장.",
     "feedEyebrow": "사진",
-    "feedTitle": "작은 순간들",
+    "feedTitle": "순간들",
     "carouselLabel": "사진 캐러셀",
     "prev": "이전 사진",
     "next": "다음 사진",
     "dots": "슬라이드 위치",
     "post1Meta": "졸업 · 2024",
-    "post1Caption": "고등학교를 졸업하고 KBTU에 합격했다는 소식을 전하게 되어 기쁩니다! 🎓✨",
+    "post1Caption": "고등학교를 졸업하고 KBTU에 입학했어요. 🎓",
     "post1Alt1": "고등학교 졸업식의 누라실",
     "post1Alt2": "졸업식에서 학교장과 함께한 누라실",
     "post1Alt3": "졸업식에서 꽃을 받는 누라실",
     "post1Alt4": "졸업식 후 꽃을 들고 있는 누라실",
-    "post1Alt5": "반 친구들과 졸업을 축하하는 누라실"
+    "post1Alt5": "반 친구들과 졸업을 축하하는 누라실",
+    "post2Meta": "EPAM Systems",
+    "post2Caption": "EPAM 교육. 💻",
+    "post2Alt1": "EPAM 교육 사진 1",
+    "post2Alt2": "EPAM 교육 사진 2",
+    "post2Alt3": "EPAM 교육 사진 3",
+    "post2Alt4": "EPAM 교육 사진 4"
   }
 }

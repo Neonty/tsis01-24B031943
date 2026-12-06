@@ -37,24 +37,60 @@
   </header>
 
   <main id="main">
-    <section class="page-hero">
+    <section class="page-hero page-hero-compact">
       <div class="container inner" data-reveal>
         <div>
-          <p class="eyebrow" data-i18n="moments.eyebrow">Moments</p>
           <h1 data-i18n="moments.title">Moments</h1>
         </div>
-        <p class="lead" data-i18n="moments.lead">A few photos and memories I want to keep here.</p>
       </div>
     </section>
 
     <section class="section" aria-labelledby="moments-heading">
       <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="eyebrow" data-i18n="moments.feedEyebrow">Photos</p>
-          <h2 id="moments-heading" data-i18n="moments.feedTitle">Little snapshots</h2>
-        </div>
+        <h2 id="moments-heading" class="sr-only" data-i18n="moments.feedTitle">Moments</h2>
 
         <div class="moments-feed">
+          <article class="post-card" data-reveal>
+            <div class="post-top">
+              <div class="post-author">
+                <span class="post-avatar" aria-hidden="true">NN</span>
+                <div>
+                  <p class="post-name">Nurgazin Nurassyl</p>
+                  <p class="post-meta" data-i18n="moments.post2Meta">EPAM Systems</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel" data-carousel aria-label="Photo carousel" data-i18n-attr="aria-label:moments.carouselLabel">
+              <div class="carousel-viewport">
+                <div class="carousel-track">
+                  <figure class="carousel-slide">
+                    <img src="assets/images/blog/epam-1.png" alt="EPAM Systems photo 1" data-i18n-attr="alt:moments.post2Alt1" loading="lazy">
+                  </figure>
+                  <figure class="carousel-slide">
+                    <img src="assets/images/blog/epam-2.png" alt="EPAM Systems photo 2" data-i18n-attr="alt:moments.post2Alt2" loading="lazy">
+                  </figure>
+                  <figure class="carousel-slide">
+                    <img src="assets/images/blog/epam-3.png" alt="EPAM Systems photo 3" data-i18n-attr="alt:moments.post2Alt3" loading="lazy">
+                  </figure>
+                  <figure class="carousel-slide">
+                    <img src="assets/images/blog/epam-4.png" alt="EPAM Systems photo 4" data-i18n-attr="alt:moments.post2Alt4" loading="lazy">
+                  </figure>
+                </div>
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Previous photo" data-i18n-attr="aria-label:moments.prev">&#10094;</button>
+              <button class="carousel-btn next" type="button" aria-label="Next photo" data-i18n-attr="aria-label:moments.next">&#10095;</button>
+              <div class="carousel-ui">
+                <div class="carousel-dots" aria-label="Slide position" data-i18n-attr="aria-label:moments.dots"></div>
+                <p class="carousel-count"><span class="carousel-current">1</span> / <span class="carousel-total">4</span></p>
+              </div>
+            </div>
+
+            <div class="post-body">
+              <p class="post-caption" data-i18n="moments.post2Caption">EPAM training. 💻</p>
+            </div>
+          </article>
+
           <article class="post-card" data-reveal>
             <div class="post-top">
               <div class="post-author">
@@ -95,7 +131,7 @@
             </div>
 
             <div class="post-body">
-              <p class="post-caption" data-i18n="moments.post1Caption">Happy to share that I graduated from high school and got into KBTU! 🎓✨</p>
+              <p class="post-caption" data-i18n="moments.post1Caption">Graduated from high school and got into KBTU. 🎓</p>
             </div>
           </article>
         </div>
