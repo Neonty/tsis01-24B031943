@@ -146,14 +146,14 @@
     "languageEnglishText": "Профессиональное общение на уровне выше среднего.",
     "plansTodo": "После выпуска планирую год отслужить в армии, а затем начать работать .NET-разработчиком (магистратуру не планирую). После 1–2 лет работы и практики на LeetCode хочу податься в компанию уровня FAANG, например Google.",
     "epamTitle": ".NET development",
-    "epamText": "Обучение / курс (детали можно уточнить).",
+    "epamText": "Structured Programming in C#, Data Structures, Object-Oriented Programming, Delegates & LINQ, .NET Advanced, Concurrency in .NET, ASP.NET Core, Prompt Engineering foundations, .NET Development with AI Tools, Capstone Project.",
     "epamMeta": "Обучение",
     "trainingEyebrow": "Обучение",
     "trainingTitle": "Дополнительное обучение",
     "epamOrg": "EPAM Systems",
     "epamPeriod": "нояб. 2025 - июль 2026",
     "epamMode": "Онлайн",
-    "epamPhotoAlt": "Обучение в EPAM Systems"
+    "epamPhotoAlt": "Обучение EPAM по .NET development"
   },
   "subjects": {
     "eyebrow": "Предметы",
@@ -283,7 +283,7 @@
     "post1Alt4": "Нурасыл с цветами после выпускного",
     "post1Alt5": "Нурасыл празднует выпускной с одноклассниками",
     "post2Meta": "EPAM Systems",
-    "post2Caption": "Обучение в EPAM. 💻",
+    "post2Caption": "I am thrilled to share that I've successfully completed the \".NET Development with AI Tools\" course and earned two certificates of completion!\n\nThis was an incredibly intense journey. We took a deep dive into the modern Microsoft stack, covering everything from C# OOP, Data Structures, and LINQ, to Concurrency, Entity Framework Core, and building robust APIs with ASP.NET Core.\n\nA massive thank you to EPAM Systems and the Tech Orda program by Astana Hub for organizing such a high-quality program and investing in the developer community. Your commitment to accessible tech education is truly inspiring! 🙌\n\nExcited to apply these skills to my upcoming projects. Let's keep building!\n\nEPAM Systems Astana Hub\n#dotnet #csharp #aspnetcore #softwareengineering #epam #astanahub #techorda #webdevelopment #entityframework",
     "post2Alt1": "Фото с обучения EPAM 1",
     "post2Alt2": "Фото с обучения EPAM 2",
     "post2Alt3": "Фото с обучения EPAM 3",

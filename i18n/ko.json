@@ -146,14 +146,14 @@
     "languageEnglishText": "중상급 수준의 전문적 의사소통.",
     "plansTodo": "졸업 후 1년간 군 복무를 마치고 .NET 개발자로 일할 계획입니다(석사 계획 없음). 1–2년의 실무 경험과 LeetCode 연습 후 Google 같은 FAANG 기업에 지원하고 싶습니다.",
     "epamTitle": ".NET development",
-    "epamText": "교육 / 과정 (세부 정보는 업데이트 가능).",
+    "epamText": "Structured Programming in C#, Data Structures, Object-Oriented Programming, Delegates & LINQ, .NET Advanced, Concurrency in .NET, ASP.NET Core, Prompt Engineering foundations, .NET Development with AI Tools, Capstone Project.",
     "epamMeta": "교육",
     "trainingEyebrow": "교육",
     "trainingTitle": "추가 교육",
     "epamOrg": "EPAM Systems",
     "epamPeriod": "2025년 11월 - 2026년 7월",
     "epamMode": "온라인",
-    "epamPhotoAlt": "EPAM Systems 교육"
+    "epamPhotoAlt": "EPAM .NET development 교육"
   },
   "subjects": {
     "eyebrow": "과목",
@@ -283,7 +283,7 @@
     "post1Alt4": "졸업식 후 꽃을 들고 있는 누라실",
     "post1Alt5": "반 친구들과 졸업을 축하하는 누라실",
     "post2Meta": "EPAM Systems",
-    "post2Caption": "EPAM 교육. 💻",
+    "post2Caption": "I am thrilled to share that I've successfully completed the \".NET Development with AI Tools\" course and earned two certificates of completion!\n\nThis was an incredibly intense journey. We took a deep dive into the modern Microsoft stack, covering everything from C# OOP, Data Structures, and LINQ, to Concurrency, Entity Framework Core, and building robust APIs with ASP.NET Core.\n\nA massive thank you to EPAM Systems and the Tech Orda program by Astana Hub for organizing such a high-quality program and investing in the developer community. Your commitment to accessible tech education is truly inspiring! 🙌\n\nExcited to apply these skills to my upcoming projects. Let's keep building!\n\nEPAM Systems Astana Hub\n#dotnet #csharp #aspnetcore #softwareengineering #epam #astanahub #techorda #webdevelopment #entityframework",
     "post2Alt1": "EPAM 교육 사진 1",
     "post2Alt2": "EPAM 교육 사진 2",
     "post2Alt3": "EPAM 교육 사진 3",
