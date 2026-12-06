@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Moments and photos from Nurgazin Nurassyl's life.">
+  <title>Moments | Nurgazin Nurassyl</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="moments">
+  <a class="skip-link" href="#main" data-i18n="common.skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">NN</span>
+        <span class="brand-text">Nurgazin Nurassyl</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary" data-i18n-attr="aria-label:common.primaryNav">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a class="nav-link" href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a class="nav-link" href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a class="nav-link" href="activities.html" data-i18n="nav.activities">Hobbies</a></li>
+          <li><a class="nav-link is-current" href="moments.html" data-i18n="nav.moments" aria-current="page">Moments</a></li>
+        </ul>
+      </nav>
+      <div class="language-switcher" role="group" aria-label="Language selector" data-i18n-attr="aria-label:common.languageSwitcher">
+        <button class="lang-btn" type="button" data-lang="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
+        <button class="lang-btn" type="button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
+        <button class="lang-btn is-active" type="button" data-lang="en" data-testid="lang-en" aria-pressed="true">EN</button>
+        <button class="lang-btn" type="button" data-lang="tr" data-testid="lang-tr" aria-pressed="false">TR</button>
+        <button class="lang-btn" type="button" data-lang="ko" data-testid="lang-ko" aria-pressed="false">KO</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container inner" data-reveal>
+        <div>
+          <p class="eyebrow" data-i18n="moments.eyebrow">Moments</p>
+          <h1 data-i18n="moments.title">Moments</h1>
+        </div>
+        <p class="lead" data-i18n="moments.lead">A few photos and memories I want to keep here.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="moments-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-i18n="moments.feedEyebrow">Photos</p>
+          <h2 id="moments-heading" data-i18n="moments.feedTitle">Little snapshots</h2>
+        </div>
+
+        <div class="moments-feed">
+          <article class="post-card" data-reveal>
+            <div class="post-top">
+              <div class="post-author">
+                <span class="post-avatar" aria-hidden="true">NN</span>
+                <div>
+                  <p class="post-name">Nurgazin Nurassyl</p>
+                  <p class="post-meta" data-i18n="moments.post1Meta">Graduation · 2024</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel" data-carousel aria-label="Photo carousel" data-i18n-attr="aria-label:moments.carouselLabel">
+              <div class="carousel-viewport">
+                <div class="carousel-track">
+                  <figure class="carousel-slide">
+                    <img src="assets/images/blog/grad-1.png" alt="Graduation photo 1" data-i18n-attr="alt:moments.post1Alt1" loading="lazy">
+                  </figure>
+                  <figure class="carousel-slide">
+                    <img src="assets/images/blog/grad-2.png" alt="Graduation photo 2" data-i18n-attr="alt:moments.post1Alt2" loading="lazy">
+                  </figure>
+                  <figure class="carousel-slide">
+                    <img src="assets/images/blog/grad-3.png" alt="Graduation photo 3" data-i18n-attr="alt:moments.post1Alt3" loading="lazy">
+                  </figure>
+                  <figure class="carousel-slide">
+                    <img src="assets/images/blog/grad-4.png" alt="Graduation photo 4" data-i18n-attr="alt:moments.post1Alt4" loading="lazy">
+                  </figure>
+                  <figure class="carousel-slide">
+                    <img src="assets/images/blog/grad-5.png" alt="Graduation photo 5" data-i18n-attr="alt:moments.post1Alt5" loading="lazy">
+                  </figure>
+                </div>
+              </div>
+              <button class="carousel-btn prev" type="button" aria-label="Previous photo" data-i18n-attr="aria-label:moments.prev">&#10094;</button>
+              <button class="carousel-btn next" type="button" aria-label="Next photo" data-i18n-attr="aria-label:moments.next">&#10095;</button>
+              <div class="carousel-ui">
+                <div class="carousel-dots" aria-label="Slide position" data-i18n-attr="aria-label:moments.dots"></div>
+                <p class="carousel-count"><span class="carousel-current">1</span> / <span class="carousel-total">5</span></p>
+              </div>
+            </div>
+
+            <div class="post-body">
+              <p class="post-caption" data-i18n="moments.post1Caption">Happy to share that I graduated from high school and got into KBTU! 🎓✨</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-section="privacy">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <strong>Nurgazin Nurassyl</strong>
+        <span data-i18n="footer.copyright">© 2026 Nurgazin Nurassyl.</span>
+        <span data-i18n="footer.privacyNote">This site shares only public portfolio information and does not collect private data.</span>
+      </p>
+      <div class="footer-links">
+        <a href="https://t.me/Neonty1" target="_blank" rel="noopener noreferrer" data-i18n="footer.telegram">Telegram</a>
+        <a href="https://leetcode.com/u/Neonty/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+        <a href="https://codeforces.com/profile/Neonty" target="_blank" rel="noopener noreferrer">Codeforces</a>
+        <a href="privacy.html" data-i18n="footer.privacyLink">Privacy note</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
