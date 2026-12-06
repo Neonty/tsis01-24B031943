@@ -145,9 +145,15 @@
     "languageEnglish": "English",
     "languageEnglishText": "Upper-intermediate professional communication.",
     "plansTodo": "After graduation I plan to serve one year in the army and then start working as a .NET developer (no master's degree planned). After 1–2 years of work and LeetCode practice, I want to apply to a FAANG company such as Google.",
-    "epamTitle": "EPAM Systems",
+    "epamTitle": ".NET development",
     "epamText": "Training / course (details can be updated).",
-    "epamMeta": "Training"
+    "epamMeta": "Training",
+    "trainingEyebrow": "Training",
+    "trainingTitle": "Additional training",
+    "epamOrg": "EPAM Systems",
+    "epamPeriod": "Nov 2025 - Jul 2026",
+    "epamMode": "Online",
+    "epamPhotoAlt": "EPAM Systems training"
   },
   "subjects": {
     "eyebrow": "Subjects",

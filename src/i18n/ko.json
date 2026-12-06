@@ -145,9 +145,15 @@
     "languageEnglish": "영어",
     "languageEnglishText": "중상급 수준의 전문적 의사소통.",
     "plansTodo": "졸업 후 1년간 군 복무를 마치고 .NET 개발자로 일할 계획입니다(석사 계획 없음). 1–2년의 실무 경험과 LeetCode 연습 후 Google 같은 FAANG 기업에 지원하고 싶습니다.",
-    "epamTitle": "EPAM Systems",
+    "epamTitle": ".NET development",
     "epamText": "교육 / 과정 (세부 정보는 업데이트 가능).",
-    "epamMeta": "교육"
+    "epamMeta": "교육",
+    "trainingEyebrow": "교육",
+    "trainingTitle": "추가 교육",
+    "epamOrg": "EPAM Systems",
+    "epamPeriod": "2025년 11월 - 2026년 7월",
+    "epamMode": "온라인",
+    "epamPhotoAlt": "EPAM Systems 교육"
   },
   "subjects": {
     "eyebrow": "과목",

@@ -145,9 +145,15 @@
     "languageEnglish": "Ағылшын тілі",
     "languageEnglishText": "Upper-intermediate деңгейіндегі кәсіби қарым-қатынас.",
     "plansTodo": "Университетті бітіргеннен кейін бір жыл әскерде қызмет етуді, содан кейін .NET әзірлеуші болып жұмыс бастауды жоспарлаймын (магистратура жоспарланбаған). 1–2 жыл жұмыс пен LeetCode тәжірибесінен кейін Google сияқты FAANG компаниясына өтініш бергім келеді.",
-    "epamTitle": "EPAM Systems",
+    "epamTitle": ".NET development",
     "epamText": "Оқу / курс (мәліметін кейін нақтылауға болады).",
-    "epamMeta": "Оқу"
+    "epamMeta": "Оқу",
+    "trainingEyebrow": "Оқу",
+    "trainingTitle": "Қосымша оқу",
+    "epamOrg": "EPAM Systems",
+    "epamPeriod": "Қар. 2025 - Шіл. 2026",
+    "epamMode": "Онлайн",
+    "epamPhotoAlt": "EPAM Systems оқуы"
   },
   "subjects": {
     "eyebrow": "Курстар",

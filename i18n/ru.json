@@ -145,9 +145,15 @@
     "languageEnglish": "Английский",
     "languageEnglishText": "Профессиональное общение на уровне выше среднего.",
     "plansTodo": "После выпуска планирую год отслужить в армии, а затем начать работать .NET-разработчиком (магистратуру не планирую). После 1–2 лет работы и практики на LeetCode хочу податься в компанию уровня FAANG, например Google.",
-    "epamTitle": "EPAM Systems",
+    "epamTitle": ".NET development",
     "epamText": "Обучение / курс (детали можно уточнить).",
-    "epamMeta": "Обучение"
+    "epamMeta": "Обучение",
+    "trainingEyebrow": "Обучение",
+    "trainingTitle": "Дополнительное обучение",
+    "epamOrg": "EPAM Systems",
+    "epamPeriod": "нояб. 2025 - июль 2026",
+    "epamMode": "Онлайн",
+    "epamPhotoAlt": "Обучение в EPAM Systems"
   },
   "subjects": {
     "eyebrow": "Предметы",

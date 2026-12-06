@@ -145,9 +145,15 @@
     "languageEnglish": "İngilizce",
     "languageEnglishText": "Orta-üstü düzeyde profesyonel iletişim.",
     "plansTodo": "Mezun olduktan sonra bir yıl askerlik yapmayı, ardından .NET geliştirici olarak çalışmaya başlamayı planlıyorum (yüksek lisans planım yok). 1–2 yıl çalışma ve LeetCode pratiğinden sonra Google gibi bir FAANG şirketine başvurmak istiyorum.",
-    "epamTitle": "EPAM Systems",
+    "epamTitle": ".NET development",
     "epamText": "Eğitim / kurs (detaylar güncellenebilir).",
-    "epamMeta": "Eğitim"
+    "epamMeta": "Eğitim",
+    "trainingEyebrow": "Eğitim",
+    "trainingTitle": "Ek eğitim",
+    "epamOrg": "EPAM Systems",
+    "epamPeriod": "Kas 2025 - Tem 2026",
+    "epamMode": "Online",
+    "epamPhotoAlt": "EPAM Systems eğitimi"
   },
   "subjects": {
     "eyebrow": "Dersler",

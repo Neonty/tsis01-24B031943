@@ -667,6 +667,25 @@ button { cursor: pointer; }
 }
 .post-card + .post-card { position: relative; }
 .post-top { padding: 1rem 1.1rem 0.9rem; border-bottom: 1px solid rgba(58,24,32,0.08); background: #fbf7f2; }
+
+/* Training card */
+.training-card {
+  display: grid;
+  gap: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+  max-width: 52rem;
+}
+.training-media { background: #f3eae1; border-bottom: 1px solid var(--line); padding: 0; }
+.training-media img { width: 100%; height: auto; display: block; }
+.training-body { padding: 1.1rem 1.2rem 1.25rem; display: grid; gap: 0.6rem; }
+.training-body h3 {
+  font-size: 1.5rem; line-height: 1.1; letter-spacing: -0.03em; font-weight: 850;
+}
+.training-meta { margin-top: 0.15rem; }
 .post-author { display: flex; align-items: center; gap: 0.8rem; }
 .post-avatar {
   width: 2.7rem; height: 2.7rem; border-radius: 50%;
@@ -697,14 +716,18 @@ button { cursor: pointer; }
 .carousel-slide {
   flex: 0 0 100%; min-width: 100%; margin: 0;
   scroll-snap-align: start; scroll-snap-stop: always;
-  aspect-ratio: 4 / 5;
   background: #2f151b;
   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .carousel-slide img {
-  width: 100%; height: 100%; display: block;
-  object-fit: cover; object-position: center;
+  width: auto; max-width: 100%; height: auto; max-height: 82vh; display: block;
+  margin-inline: auto;
+  object-fit: contain; object-position: center;
   user-select: none; -webkit-user-drag: none;
+  background: #2f151b;
 }
 .carousel-btn {
   position: absolute; top: calc(50% - 1.7rem); transform: translateY(-50%);
@@ -747,5 +770,4 @@ button { cursor: pointer; }
 
 @media (max-width: 35rem) {
   .carousel-btn { width: 2.3rem; height: 2.3rem; }
-  .carousel-slide { aspect-ratio: 4 / 5; }
 }
