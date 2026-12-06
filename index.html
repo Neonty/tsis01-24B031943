@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal website of Nurgazin Nurassyl — a student from Almaty who likes building software, music, and games.">
+  <title>Nurgazin Nurassyl | Personal Website</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="common.skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">NN</span>
+        <span class="brand-text">Nurgazin Nurassyl</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary" data-i18n-attr="aria-label:common.primaryNav">
+        <ul class="nav-list">
+          <li><a class="nav-link is-current" href="index.html" data-i18n="nav.home" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a class="nav-link" href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a class="nav-link" href="activities.html" data-i18n="nav.activities">Hobbies</a></li>
+          <li><a class="nav-link" href="moments.html" data-i18n="nav.moments">Moments</a></li>
+        </ul>
+      </nav>
+
+      <div class="language-switcher" role="group" aria-label="Language selector" data-i18n-attr="aria-label:common.languageSwitcher">
+        <button class="lang-btn" type="button" data-lang="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
+        <button class="lang-btn" type="button" data-lang="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
+        <button class="lang-btn is-active" type="button" data-lang="en" data-testid="lang-en" aria-pressed="true">EN</button>
+        <button class="lang-btn" type="button" data-lang="tr" data-testid="lang-tr" aria-pressed="false">TR</button>
+        <button class="lang-btn" type="button" data-lang="ko" data-testid="lang-ko" aria-pressed="false">KO</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" data-section="intro" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-personal" data-reveal>
+          <div class="hero-personal-layout">
+            <div class="hero-avatar">
+              <img src="assets/images/profile-photo.png" alt="Portrait of Nurgazin Nurassyl" data-i18n-attr="alt:home.portraitAlt" width="400" height="500" decoding="async" fetchpriority="high">
+            </div>
+            <div class="hero-personal-content">
+              <p class="eyebrow" data-i18n="home.eyebrow">Personal website</p>
+              <h1 id="hero-title">
+                <span data-i18n="home.title">Nurgazin Nurassyl</span>
+                <span class="accent" data-i18n="home.heroAccent">Student from Almaty</span>
+              </h1>
+              <p class="hero-location" data-i18n="home.portraitTag">Almaty, Kazakhstan</p>
+              <p class="hero-lead" data-i18n="home.subtitle">I'm Nurassyl, a third-year Information Systems student at KBTU. I like building software, playing the dombra in Tumar Orchestra, and spending time with chess, games, and good stories.</p>
+              <div class="hero-meta-line" aria-label="Highlights">
+                <span data-i18n="home.stat1Label">KBTU student</span>
+                <span data-i18n="home.stat2Label">Dombra player</span>
+                <span data-i18n="home.stat3Label">Based in Almaty</span>
+              </div>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#about"><span data-i18n="home.primaryCta">More about me</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
+                <a class="button button-secondary" href="moments.html"><span data-i18n="nav.moments">Moments</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="marquee-item">Almaty</span>
+          <span class="marquee-item">KBTU</span>
+          <span class="marquee-item">Dombra</span>
+          <span class="marquee-item">Tumar Orchestra</span>
+          <span class="marquee-item">Chess</span>
+          <span class="marquee-item">Game Dev</span>
+          <span class="marquee-item">C#</span>
+          <span class="marquee-item">Music</span>
+          <span class="marquee-item">Good Stories</span>
+          <span class="marquee-item">Almaty</span>
+          <span class="marquee-item">KBTU</span>
+          <span class="marquee-item">Dombra</span>
+          <span class="marquee-item">Tumar Orchestra</span>
+          <span class="marquee-item">Chess</span>
+          <span class="marquee-item">Game Dev</span>
+          <span class="marquee-item">C#</span>
+          <span class="marquee-item">Music</span>
+          <span class="marquee-item">Good Stories</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-i18n="home.aboutEyebrow">About me</p>
+          <h2 id="about-heading" data-i18n="home.aboutTitle">A little about me</h2>
+          <p data-i18n="home.aboutText">I'm studying Information Systems at Kazakh-British Technical University. I enjoy learning how things work, building projects with friends, and finding balance between studies, music, and hobbies.</p>
+        </div>
+        <div class="stats-row" data-reveal>
+          <div class="stat">
+            <span class="stat-value">KBTU</span>
+            <span class="stat-label" data-i18n="home.stat1Label">KBTU student</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Dombra</span>
+            <span class="stat-label" data-i18n="home.stat2Label">Dombra player</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">Almaty</span>
+            <span class="stat-label" data-i18n="home.stat3Label">Based in Almaty</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-section="projects" aria-labelledby="featured-projects-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-i18n="home.projectsEyebrow">Things I build</p>
+          <h2 id="featured-projects-heading" data-i18n="home.projectsTitle">Projects I’ve made</h2>
+          <p data-i18n="home.projectsText">Some things I’ve built while learning and experimenting with code.</p>
+        </div>
+
+        <div class="card-grid three">
+          <article class="card" data-reveal>
+            <p class="card-number">01</p>
+            <p class="card-kicker" data-i18n="home.project1Tag">C# / .NET</p>
+            <h3 data-i18n="home.project1Title">Horoscope</h3>
+            <p data-i18n="home.project1Text">A C# console/app project for horoscope logic and user input, built to practice core C# and clean program structure.</p>
+            <a class="text-link" href="https://github.com/Neonty/.NET_CS_projects/tree/main/Horoscope" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.repoButton">Repository</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="card card-dark" data-reveal>
+            <p class="card-number">02</p>
+            <p class="card-kicker" data-i18n="home.project2Tag">ASP.NET Core</p>
+            <h3 data-i18n="home.project2Title">To-Do List</h3>
+            <p data-i18n="home.project2Text">A multi-project to-do app with Web API, web app, data layer, and tests — practice in ASP.NET Core architecture and CRUD.</p>
+            <a class="text-link" href="https://github.com/Neonty/.NET_CS_projects/tree/main/To-Do_List" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.repoButton">Repository</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <article class="card" data-reveal>
+            <p class="card-number">03</p>
+            <p class="card-kicker" data-i18n="home.project3Tag">Game development</p>
+            <h3 data-i18n="home.project3Title">Unity Platformer</h3>
+            <p data-i18n="home.project3Text">A 2D platformer prototype in Unity/C# focused on movement, gameplay mechanics, and level interaction.</p>
+            <a class="text-link" href="https://github.com/Neonty/Unity-projects/tree/main/Platformer" target="_blank" rel="noopener noreferrer"><span data-i18n="projects.repoButton">Repository</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" data-section="education" aria-labelledby="education-heading">
+      <div class="container split" data-reveal>
+        <div>
+          <p class="eyebrow" data-i18n="home.educationEyebrow">Education</p>
+          <h2 id="education-heading" data-i18n="home.educationTitle">Kazakh-British Technical University</h2>
+          <p class="meta-pill" data-i18n="home.educationMeta">Bachelor's degree, 3rd year</p>
+        </div>
+        <div>
+          <p data-i18n="home.educationText">I study at Kazakh-British Technical University in Almaty, where I'm building a foundation in algorithms, databases, networks, and software engineering.</p>
+          <p class="muted-note" data-i18n="home.educationNote">Major: Information Systems, School of Information Technology and Engineering (2024–2028).</p>
+          <p class="hero-actions"><a class="button button-secondary" href="education.html" data-i18n="home.educationLink">More about education</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-section="plans" aria-labelledby="plans-heading">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-i18n="home.plansEyebrow">Looking ahead</p>
+          <h2 id="plans-heading" data-i18n="home.plansTitle">Plans for the future</h2>
+        </div>
+        <div class="card-grid two">
+          <article class="card card-lime" data-reveal>
+            <p class="card-number">A</p>
+            <h3 data-i18n="home.plan1Title">Grow as a developer</h3>
+            <p data-i18n="home.plan1Text">After graduation I plan to serve one year in the army, then start working as a .NET developer. After 1–2 years of work and continued LeetCode practice, I want to apply to a FAANG company such as Google.</p>
+          </article>
+          <article class="card" data-reveal>
+            <p class="card-number">B</p>
+            <h3 data-i18n="home.plan2Title">Make games with friends</h3>
+            <p data-i18n="home.plan2Text">Together with friends I want to develop our game projects over the next 3–5 years and, if they succeed, continue building new ideas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" data-section="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-panel" data-reveal>
+          <div>
+            <p class="eyebrow" data-i18n="home.contactEyebrow">Contact</p>
+            <h2 id="contact-heading" data-i18n="home.contactTitle">Say hello</h2>
+            <p data-i18n="home.contactText">If you'd like to connect, here are the public profiles where I can be found.</p>
+          </div>
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-label" data-i18n="home.contactEmailLabel">Email</span>
+              <span class="contact-value" data-i18n="home.contactEmailValue">Available on request via Telegram.</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label" data-i18n="home.contactTelegramLabel">Telegram</span>
+              <span class="contact-value"><a href="https://t.me/Neonty1" target="_blank" rel="noopener noreferrer" data-i18n="home.contactTelegramValue">@Neonty1</a></span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label" data-i18n="home.contactGithubLabel">GitHub</span>
+              <span class="contact-value"><a href="https://github.com/Neonty" target="_blank" rel="noopener noreferrer" data-i18n="home.contactGithubValue">github.com/Neonty</a></span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label" data-i18n="home.contactLinkedinLabel">LinkedIn</span>
+              <span class="contact-value"><a href="https://www.linkedin.com/in/nurassyl-nurgazin-800963333" target="_blank" rel="noopener noreferrer" data-i18n="home.contactLinkedinValue">linkedin.com/in/nurassyl-nurgazin-800963333</a></span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">LeetCode</span>
+              <span class="contact-value"><a href="https://leetcode.com/u/Neonty/" target="_blank" rel="noopener noreferrer">leetcode.com/u/Neonty</a></span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Codeforces</span>
+              <span class="contact-value"><a href="https://codeforces.com/profile/Neonty" target="_blank" rel="noopener noreferrer">codeforces.com/profile/Neonty</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-section="privacy">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <strong>Nurgazin Nurassyl</strong>
+        <span data-i18n="footer.copyright">© 2026 Nurgazin Nurassyl.</span>
+        <span data-i18n="footer.privacyNote">This site shares only public portfolio information and does not collect private data.</span>
+      </p>
+      <div class="footer-links">
+        <a href="https://t.me/Neonty1" target="_blank" rel="noopener noreferrer" data-i18n="footer.telegram">Telegram</a>
+        <a href="https://leetcode.com/u/Neonty/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+        <a href="https://codeforces.com/profile/Neonty" target="_blank" rel="noopener noreferrer">Codeforces</a>
+        <a href="privacy.html" data-i18n="footer.privacyLink">Privacy note</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
