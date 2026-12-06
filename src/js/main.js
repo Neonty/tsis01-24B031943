@@ -412,6 +412,17 @@
     });
   }
 
+  function setupMomentsFeed() {
+    var feed = document.querySelector('.moments-feed');
+    if (!feed) return;
+    var posts = Array.prototype.slice.call(feed.querySelectorAll('.post-card[data-date]'));
+    if (posts.length < 2) return;
+    posts.sort(function (a, b) {
+      return String(b.getAttribute('data-date') || '').localeCompare(String(a.getAttribute('data-date') || ''));
+    });
+    posts.forEach(function (post) { feed.appendChild(post); });
+  }
+
   function init() {
     var reducedMotion = window.matchMedia &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -427,6 +438,7 @@
     });
 
     setLanguage(detectLanguage(), { persist: false }).then(function() {
+      setupMomentsFeed();
       setupReveal();
       setupCounters();
       setupCarousels();
