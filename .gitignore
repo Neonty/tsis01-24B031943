@@ -1,4 +1,4 @@
-﻿# OS
+# OS
 .DS_Store
 Thumbs.db
 desktop.ini
@@ -21,3 +21,6 @@ desktop.ini
 # Python cache
 __pycache__/
 *.pyc
+
+# Local InfinityFree upload bundle
+src-deploy.zip

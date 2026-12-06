@@ -2,16 +2,15 @@
 
 ## 1. Architecture (static)
 - **Type:** static multi-page website.
-- **Pages:** `index.html`, `education.html`, `subjects.html`, `projects.html`, `activities.html`, `privacy.html`.
-- **Styling:** `css/style.css` (mobile-first, CSS variables, responsive breakpoints).
-- **Behavior:** `js/config.js` (language/page config) + `js/main.js` (i18n loading, fallback, localStorage, DOM translation, reveal/counters).
-- **Content/i18n:** `i18n/*.json` dictionaries; HTML contains English fallback text and `data-i18n`/`data-i18n-attr`.
-- **Assets:** `assets/favicon.svg`, `assets/images/profile-photo.jpg`.
+- **Pages:** `index.html`, `education.html`, `subjects.html` (redirect to `education.html`), `projects.html`, `activities.html`, `moments.html`, `privacy.html`.
+- **Styling:** `css/style.css` (mobile-first, CSS variables, responsive breakpoints, carousel and reveal styles).
+- **Behavior:** `js/config.js` (language/page config, `nurgazin.portfolio.language` localStorage key) + `js/main.js` (i18n loading, fallback, localStorage, DOM translation, reveal/counters, carousels, reverse-chronological Moments feed sorting).
+- **Content/i18n:** `i18n/*.json` dictionaries (`kk`, `ru`, `en` required + `tr`, `ko` bonus); HTML contains English fallback text and `data-i18n`/`data-i18n-attr`.
+- **Assets:** `assets/favicon.svg`, `assets/images/profile-photo.jpg`, and `assets/images/blog/*` (PNG/WebP photos and project screenshots).
 
 ## 2. Design direction
-- Lando Norris-inspired *feel*: bold typography, dark/lime contrast, energetic but clean.
-- Adapted for a student/.NET portfolio: professional, readable, fast, no heavy media.
-- Lime accent `#D7FF00` on dark green-black `#101A0F` with off-white content surfaces.
+- Initially explored a high-contrast dark/lime layout inspired by landonorris.com, then refined into a warm burgundy (`#3a1820` / `#4a1f2a`), gold (`#d4b37a`), and cream (`#f6efe8`) palette for better balance between bold contrast and editorial readability.
+- Lightweight static architecture: fast load, system font stack, CSS marquee/reveal/counters, and native scroll-snap carousels with zero external frameworks.
 
 ## 3. Key design decisions (trade-offs)
 1. **Static multi-page site (no framework/build)**

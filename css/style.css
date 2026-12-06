@@ -632,7 +632,7 @@ button { cursor: pointer; }
 @media (max-width: 47.99rem) {
   .brand-text { max-width: 8.4rem; font-size: 0.9rem; }
 }
-@media (max-width: 25rem) {
+@media (max-width: 28rem) {
   .container { width: min(100% - 1.4rem, var(--container)); }
   .brand-text { display: none; }
   .lang-btn { min-width: 1.85rem; padding-inline: 0.22rem; font-size: 0.62rem; }

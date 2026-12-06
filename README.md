@@ -2,14 +2,14 @@
 
 ## Student
 - Name: Nurgazin Nurassyl
-- Student ID: TODO
-- Group: TODO
+- Student ID: 24B031943
+- Group: Tuesday 13-16
 
 ## Links
 - Website (HTTPS): https://TODO-INFINITYFREE-URL/
-- Repository: https://github.com/TODO-USERNAME/tsis01-TODO-STUDENT-ID
-- Release tag: `v1.0` (TODO: create before submission)
-- Demo video: see `submission/04_Demo.txt` (TODO)
+- Repository: https://github.com/Neonty/tsis01-24B031943
+- Release tag: `v1.0` (TODO: move tag to final commit after deployment & evidence update)
+- Demo / Launch details: see `submission/04_Demo.txt`
 
 ## Scope
 A static personal portfolio website for Nurgazin Nurassyl. It presents public information only: introduction, education, completed subjects, projects, hobbies/activities, future plans, and public contact/professional links.
@@ -42,7 +42,7 @@ Then open `http://127.0.0.1:4173/src/` (or serve `src/` as the document root).
 
 ## Repository map
 ```text
-tsis01-<StudentID>/
+tsis01-24B031943/
   README.md
   AGENTS.md
   LICENSES.md
@@ -53,6 +53,7 @@ tsis01-<StudentID>/
     subjects.html
     projects.html
     activities.html
+    moments.html
     privacy.html
     css/style.css
     js/config.js
@@ -73,13 +74,13 @@ tsis01-<StudentID>/
     diagrams/
     evidence/
   ai/
-    exchange-01.md ... exchange-06.md
+    exchange-01.md ... exchange-09.md
   submission/
-    01_Report.pdf           (TODO: build/export)
+    01_Report.pdf
     02_Source.txt
-    03_AI_Evidence.pdf      (TODO: build/export)
+    03_AI_Evidence.pdf
     04_Demo.txt
-    05_presentation.pptx    (TODO)
+    05_presentation.pptx
 ```
 
 ## Notes

@@ -1,4 +1,4 @@
 URL: https://TODO-INFINITYFREE-URL/
 Commit: v1.0
 Test credentials: not required
-Known limitations: Turkish/Korean are bonus languages (KK/RU/EN required). Project case-study screenshots/live demos are not published yet. Final deployment URL and v1.0 commit SHA must be confirmed before submission.
+Known limitations: Turkish (tr) and Korean (ko) are bonus languages (KK/RU/EN required). Live InfinityFree URL and post-deploy verification must be completed after uploading src/ contents to htdocs.

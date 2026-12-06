@@ -10,19 +10,19 @@
 - [x] No secrets/private data.
 - [x] Relative asset paths.
 - [x] UTF-8 encoding.
-- [ ] Final owner review of text accuracy (TODO).
-- [ ] Confirm final public HTTPS URL (TODO).
+- [x] Owner reviewed content and public contact settings.
+- [ ] Confirm final public HTTPS URL after InfinityFree upload (TODO).
 
 ## 3. Deployment steps
-1. Log in to InfinityFree control panel / file manager (or FTP).
-2. Open `htdocs/`.
-3. Upload all files/folders from local `src/`:
-   - `index.html`, `education.html`, `subjects.html`, `projects.html`, `activities.html`, `privacy.html`
+1. Log in to InfinityFree control panel (`https://dash.infinityfree.com/`), create/select your free subdomain hosting account, and open **File Manager** (or connect via FTP).
+2. Open `htdocs/` and remove any default placeholder file (such as `index2.html`).
+3. Upload all files/folders from local `src/` (or use **Upload & Unzip** with `src-deploy.zip`):
+   - `index.html`, `education.html`, `subjects.html`, `projects.html`, `activities.html`, `moments.html`, `privacy.html`
    - `css/`, `js/`, `i18n/`, `assets/`
-4. Ensure `index.html` is at the web root (`htdocs/index.html`).
-5. Open the public HTTPS URL and test.
+4. Ensure `index.html` is at the web root (`htdocs/index.html`, not `htdocs/src/index.html`).
+5. Enable a free InfinityFree SSL certificate under **SSL Certificates**, install it, and verify the public `https://` URL.
 
-## 4. Post-deploy verification (TODO: capture evidence)
+## 4. Post-deploy verification (pending live upload)
 - [ ] Site loads over HTTPS.
 - [ ] KK/RU/EN switch works on every main page.
 - [ ] `<html lang>` changes when switching language.
@@ -43,4 +43,4 @@ Add screenshots/logs to `docs/evidence/`:
 - `deploy-https.png` (address bar showing HTTPS)
 
 ## 6. Known deployment note
-`localStorage` may retain an old language value from previous versions. For a clean test, use a fresh browser profile or clear `portfolio-language`.
+`localStorage` may retain an old language value (`nurgazin.portfolio.language`) from earlier tests. For a clean test, use an incognito window or clear that `localStorage` key.

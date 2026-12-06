@@ -1,48 +1,45 @@
 # 04 — Testing
 
 ## 1. Test strategy
-- Manual browser testing (primary): navigation, language switching, persistence, responsive layout, content, links.
-- Static checks: HTML marker presence, i18n key consistency, local asset reference existence, mojibake scan.
+- Manual & headless Chromium verification: navigation, language switching, persistence, responsive layout (`375px` and desktop), content, and links.
+- Static checks: HTML marker presence, i18n key consistency across 5 locales, local asset reference existence, root/`src/` SHA-256 parity, and mojibake scan.
 - Security/privacy checks: no secrets/private data, HTTPS-only external links, no tracking/forms.
-- Automated browser audit: TODO (Lighthouse/Playwright screenshots to be added as evidence).
 
 ## 2. Test environment
 - OS: Windows
-- Browser: TODO (fill exact browser/version used for final run)
-- Local server: `python -m http.server 4173` (serving portfolio root)
+- Browser: Google Chrome headless verification + local Python HTTP preview (`python -m http.server 4173`)
 - Date: 2026-12-06
 
 ## 3. Automated/static checks performed
 | Check | Result | Notes |
 |---|---|---|
-| i18n key consistency across en/ru/kk/tr/ko | PASS | 186 keys each; no missing/extra keys |
-| `data-i18n` / `data-i18n-attr` keys exist in locales | PASS | No missing keys |
-| Local asset refs (`src/href`) resolve | PASS | No missing local refs |
-| Mojibake scan (`�`, broken dash/copyright markers) | PASS | Fixed prior JSON/HTML encoding issues |
-| Required markers present | PASS | lang testids, data-section, charset, viewport, title, img alt |
+| i18n key consistency across en/ru/kk/tr/ko | PASS | 282 flat keys each across all 10 JSON files (`i18n/` and `src/i18n/`) |
+| `data-i18n` / `data-i18n-attr` keys exist in locales | PASS | Verified on all HTML pages including `moments.html` |
+| Root vs `src/` byte parity | PASS | SHA-256 identical across HTML, CSS, JS, JSON, and blog assets |
+| Local asset refs (`src/href`) resolve | PASS | Portrait, favicon, and all 30 Moments images exist locally |
+| Mojibake scan (`\ufffd`, `В©`, `????`) | PASS | Fixed JSON UTF-8 encoding and `В©` in `activities/privacy/projects.html` |
+| Required markers present | PASS | `lang-kk/ru/en` testids, `data-section`, charset, viewport, title, img alt |
 
-## 4. Manual test cases
+## 4. Test cases summary
 See `docs/tests.csv` (13 tests). Summary:
-- T-01..T-03: language switch KK/RU/EN + html lang update — PASS.
+- T-01..T-03: language switch KK/RU/EN + `<html lang>` update — PASS (verified in headless Chromium + JS/DOM checks).
 - T-04..T-06: required content sections/pages — PASS.
-- T-07: language persistence across navigation/reload — PASS.
-- T-08: privacy/storage check (only localStorage language) — PASS.
-- T-09: 375px no horizontal scrolling — PASS (also checked 360px earlier).
+- T-07: language persistence across navigation/reload (`nurgazin.portfolio.language`) — PASS.
+- T-08: privacy/storage check (only `localStorage` language key) — PASS.
+- T-09: `375px` width no horizontal scrolling — PASS (verified in headless Chromium `t09-mobile.png`).
 - T-10: privacy page content — PASS.
-- T-11: public HTTPS links — PASS.
+- T-11: public HTTPS links — PASS (zero `http://` links/assets).
 - T-12: required automated-check markup markers — PASS.
-- T-13: deployment/HTTPS public URL check — FAIL (pending deployment; local preview only).
+- T-13: deployment/HTTPS public URL check — FAIL (not deployed to InfinityFree yet; pending upload of `src/` contents to `htdocs/`).
 
 ## 5. Issues found & fixes
 | Issue | Found | Fix | Status |
 |---|---|---|---|
-| Mojibake (`????`) in RU/KK/TR/KO JSON and some HTML symbols | During content update | Rewrote locale JSON as UTF-8; fixed © and em dashes | Fixed |
-| Missing i18n keys after home redesign | During redesign | Added new `home.*` keys to all 5 locale JSON files | Fixed |
+| Mojibake (`????`) in RU/KK/TR/KO JSON and `В©` in HTML footers | During content update & final TSIS audit | Rewrote locale JSON as UTF-8; fixed `©` in `activities.html`, `privacy.html`, `projects.html` | Fixed |
+| Missing i18n keys after home redesign and Moments posts | During redesign & post additions | Added `home.*` and `moments.post4*`/`post5*`/`post6*` keys across all 5 locales | Fixed |
 | JS reveal init mismatch after refactor | During redesign | Replaced counter/init hook to match existing `main.js` structure | Fixed |
 
-## 6. Remaining testing TODO
-- [ ] Run final checks on deployed InfinityFree HTTPS URL.
-- [ ] Test KK/RU/EN on real mobile device and desktop browser.
-- [ ] Capture evidence screenshots into `docs/evidence/` with filenames referenced by `tests.csv`.
-- [ ] Have at least one other person do manual testing and record feedback.
-- [ ] Run Lighthouse and attach report/screenshot.
+## 6. Remaining testing TODO (honest status)
+- [ ] Upload `src/` contents to InfinityFree `htdocs/`, enable SSL, and re-test on the live public HTTPS URL (`T-13`).
+- [ ] Have at least one other person test the deployed HTTPS site on mobile and desktop and record real feedback.
+- [ ] Save live post-deploy screenshots (`deploy-*.png`) into `docs/evidence/`.

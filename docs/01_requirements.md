@@ -12,7 +12,7 @@
 
 ## 3. Scope
 ### In scope
-- Static multi-page website (`index`, `education`, `subjects`, `projects`, `activities`, `privacy`).
+- Static multi-page website (`index`, `education`, `subjects`, `projects`, `activities`, `moments`, `privacy`).
 - Languages: Kazakh, Russian, English (required) + Turkish, Korean (bonus, complete).
 - Client-side i18n via JSON dictionaries (`src/i18n/*.json`).
 - Language persistence in `localStorage` (preference only).
