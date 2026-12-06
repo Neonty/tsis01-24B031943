@@ -287,6 +287,12 @@
     "post2Alt1": "Фото с обучения EPAM 1",
     "post2Alt2": "Фото с обучения EPAM 2",
     "post2Alt3": "Фото с обучения EPAM 3",
-    "post2Alt4": "Фото с обучения EPAM 4"
+    "post2Alt4": "Фото с обучения EPAM 4",
+    "post3Meta": "To-Do List · июнь 2026",
+    "post3Caption": "Just finished up a To-Do List app that I’ve been working on, and I wanted to share some of the architecture details. I know \"another to-do app\" sounds simple, but I actually used it as a playground to properly implement some enterprise-level patterns in ASP.NET Core without making a massive monolith.",
+    "post3Alt1": "Скриншот проекта To-Do List 1",
+    "post3Alt2": "Скриншот проекта To-Do List 2",
+    "post3Alt3": "Скриншот проекта To-Do List 3",
+    "post3Alt4": "Скриншот проекта To-Do List 4"
   }
 }

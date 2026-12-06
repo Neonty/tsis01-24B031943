@@ -287,6 +287,12 @@
     "post2Alt1": "EPAM training photo 1",
     "post2Alt2": "EPAM training photo 2",
     "post2Alt3": "EPAM training photo 3",
-    "post2Alt4": "EPAM training photo 4"
+    "post2Alt4": "EPAM training photo 4",
+    "post3Meta": "To-Do List · June 2026",
+    "post3Caption": "Just finished up a To-Do List app that I’ve been working on, and I wanted to share some of the architecture details. I know \"another to-do app\" sounds simple, but I actually used it as a playground to properly implement some enterprise-level patterns in ASP.NET Core without making a massive monolith.",
+    "post3Alt1": "To-Do List project screenshot 1",
+    "post3Alt2": "To-Do List project screenshot 2",
+    "post3Alt3": "To-Do List project screenshot 3",
+    "post3Alt4": "To-Do List project screenshot 4"
   }
 }
