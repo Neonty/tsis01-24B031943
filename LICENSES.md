@@ -4,7 +4,7 @@ This project uses only assets that are either original, created for this project
 
 | Asset | Location | Source / Owner | License / Terms | Notes |
 |---|---|---|---|---|
-| Profile portrait (`profile-photo.png`) | `src/assets/images/profile-photo.png` (and root `assets/images/profile-photo.png`) | Nurgazin Nurassyl (owner-provided) | All rights reserved / used with owner permission | Personal photo provided by the site owner for this portfolio. Do not reuse without permission. |
+| Profile portrait (`profile-photo.jpg`) | `src/assets/images/profile-photo.jpg` (and root `assets/images/profile-photo.jpg`) | Nurgazin Nurassyl (owner-provided) | All rights reserved / used with owner permission | Personal photo provided by the site owner for this portfolio. Do not reuse without permission. |
 | Favicon (`favicon.svg`) | `src/assets/favicon.svg` (and root `assets/favicon.svg`) | Created for this project (Nurgazin Nurassyl / project author) | Original work (project asset) | Simple NN monogram SVG created for the portfolio. |
 | Profile placeholder (`profile-placeholder.svg`) | `src/assets/images/profile-placeholder.svg` (and root `assets/images/profile-placeholder.svg`) | Created for this project (Nurgazin Nurassyl / project author) | Original work (project asset) | Not used by default; kept as a safe fallback asset. |
 | All HTML/CSS/JS/i18n text content | `src/*.html`, `src/css/*`, `src/js/*`, `src/i18n/*.json` | Created for this project | Original work (unless noted) | Content should be reviewed by owner for factual accuracy before final submission. |

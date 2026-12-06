@@ -6,7 +6,7 @@
 - **Styling:** `css/style.css` (mobile-first, CSS variables, responsive breakpoints).
 - **Behavior:** `js/config.js` (language/page config) + `js/main.js` (i18n loading, fallback, localStorage, DOM translation, reveal/counters).
 - **Content/i18n:** `i18n/*.json` dictionaries; HTML contains English fallback text and `data-i18n`/`data-i18n-attr`.
-- **Assets:** `assets/favicon.svg`, `assets/images/profile-photo.png`.
+- **Assets:** `assets/favicon.svg`, `assets/images/profile-photo.jpg`.
 
 ## 2. Design direction
 - Lando Norris-inspired *feel*: bold typography, dark/lime contrast, energetic but clean.
