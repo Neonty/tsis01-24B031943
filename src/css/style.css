@@ -1,4 +1,4 @@
-﻿/* =========================================================
+/* =========================================================
    Nurgazin Nurassyl — portfolio
    Lando-inspired: bold, lime accent, dark/light contrast, dynamic.
    Static, dependency-free, mobile-first.
@@ -700,6 +700,7 @@ button { cursor: pointer; }
 .post-meta { font-size: 0.74rem; color: var(--muted); margin-top: 0.12rem; font-weight: 600; }
 
 .carousel { position: relative; background: #2f151b; border-top: 1px solid rgba(58,24,32,0.06); border-bottom: 1px solid rgba(58,24,32,0.08); }
+.post-card > .carousel:last-child { border-bottom: 0; }
 .carousel-viewport {
   overflow-x: auto; overflow-y: hidden;
   scroll-snap-type: x mandatory;
