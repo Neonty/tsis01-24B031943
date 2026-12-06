@@ -307,7 +307,7 @@ button { cursor: pointer; }
 }
 .marquee-track {
   display: flex; align-items: center; width: max-content;
-  animation: marquee 24s linear infinite;
+  animation: marquee 36s linear infinite;
   will-change: transform;
 }
 .marquee:hover .marquee-track { animation-play-state: paused; }
@@ -327,7 +327,7 @@ button { cursor: pointer; }
 
 /* ---------- Sections ---------- */
 .section {
-  padding-block: 3.5rem;
+  padding-block: 2.8rem;
   border-bottom: 1px solid var(--line);
   content-visibility: auto;
   contain-intrinsic-size: 1px 600px;
@@ -540,24 +540,25 @@ button { cursor: pointer; }
 
 /* ---------- Page hero (inner pages) ---------- */
 .page-hero {
-  padding-block: 3.2rem 2.2rem;
+  padding-block: 1.8rem 1.2rem;
   background: var(--surface-dark); color: #f6efe8;
-  border-bottom: 1px solid rgba(215,255,0,0.16);
+  border-bottom: 1px solid rgba(212, 179, 122, 0.22);
   position: relative; overflow: hidden;
 }
+.page-hero-compact { padding-block: 1.4rem 1rem; }
 .page-hero::before {
   content: ""; position: absolute; width: 30rem; height: 30rem; right: -8rem; top: -10rem;
   border-radius: 50%; background: radial-gradient(circle, rgba(215,255,0,0.18), transparent 68%);
   pointer-events: none;
 }
-.page-hero .inner { display: grid; gap: 0.8rem; position: relative; }
+.page-hero .inner { display: grid; gap: 0.35rem; position: relative; }
 .page-hero .eyebrow { color: #e7d8cf; }
 .page-hero h1 {
   font-size: clamp(2.4rem, 8vw, 4.8rem);
   line-height: 0.94; letter-spacing: -0.04em;
   font-weight: 900; text-transform: uppercase;
 }
-.page-hero .lead { max-width: 42rem; color: #d2ddd0; font-size: 1rem; line-height: 1.8; margin-top: 0.5rem; }
+.page-hero .lead { max-width: 42rem; color: #d2ddd0; font-size: 1rem; line-height: 1.7; margin-top: 0.15rem; }
 
 /* ---------- Footer ---------- */
 .site-footer {
